@@ -16,6 +16,10 @@ hilt = "2.60.1"
 androidxHilt = "1.4.0"
 kotlinxSerialization = "1.9.0"
 work = "2.12.0"
+# keep coroutines test version matched to your coroutines version
+kotlinxCoroutinesTest = "1.10.2"
+# turbine version from class
+turbine = "1.2.1"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -47,6 +51,10 @@ androidx-work-testing = { group = "androidx.work", name = "work-testing", versio
 hilt-work = { group = "androidx.hilt", name = "hilt-work", version.ref = "androidxHilt" }
 hilt-work-compiler = { group = "androidx.hilt", name = "hilt-compiler", version.ref = "androidxHilt" }
 kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinxSerialization" }
+# coroutine test library for runTest and test dispatchers
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesTest" }
+# turbine for testing Flow emissions
+turbine = { group = "app.cash.turbine", name = "turbine", version.ref = "turbine" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
